@@ -1,5 +1,5 @@
 # Patient Management System
 
-# Built basic CRUD systems
+## Built basic CRUD systems
 
-## Learning by building the stuf
+### Learning by building the stuff
