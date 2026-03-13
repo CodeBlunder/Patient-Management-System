@@ -1,0 +1,466 @@
+source /home/cyberphynix/Fast-api/myenv/bin/activate.fish
+exit
+uvicorn main:app --reload
+/home/cyberphynix/Fast-api/myenv/bin/python
+pip install fastapi uvicorn pydantic
+source myenv/bin/activate.fish
+myenv/bin/activate
+ls myenv
+source myenv/bin/activate
+source myenv/Scripts/activate
+myenv/Scripts/activate
+python -m venv myenv
+python --version
+./a.out
+./a.ot
+a.out
+g++ hell.o
+g++ -c hell.cpp
+g++ -S hell.cpp
+g++ -E hell.cpp
+npm run dev
+git log --oneline
+git commit -m "New feature is integrated"
+git add .
+git commit -m "New feature is added"
+git branch
+git pull
+git push -u origin master
+git commit -m "Made some changes"
+sudo shutdown now
+eixt
+git remote -v
+git remote add origin https://github.com/CodeBlunder/Dormo-WebApp.git
+git push -u origin main
+git status
+git commit -m "Initial Commit"
+git push dormo
+git push
+git commit -m "the application is not still in building phase"
+git init
+npm install firebase
+#include<iostream>
+using namespace std;
+void f(int i,int n){
+if(i>n){
+return;
+}
+cout<<"ohayo gosaimaas";
+f(i+1,n);
+
+}
+int main(){
+int n;
+cin>>n;
+f(1,n);
+return 0;
+}
+#include<iostream>
+using namespace std;
+void f(int i,int n){
+if(i>n){
+return;
+}
+cout<<"ohayo gosaimaas";
+f(i+1,n);
+
+}
+int main(){
+int n;
+cin>>n;
+f(1,n);
+}
+#include<iostream>
+using namespace std;
+void f(i,n){
+if(i>n){
+return;
+}
+print("ohayo gosaimaas");
+f(i+1,n);
+
+}
+int main(){
+int n;
+cin>>n;
+f(1,n);
+}
+#include<iostream>
+void f(i,n){
+if(i>n){
+return;
+}
+print("ohayo gosaimaas");
+f(i+1,n);
+
+}
+int main(){
+int n;
+cin>>n;
+f(1,n);
+}
+
+'/home/cyberphynix/maps.cpp'
+cd ..
+ls
+l
+cd PhisGuard/
+cd 5th\ shit/
+cd 5th
+cd Downloads
+npm install
+npm run
+git clone https://github.com/CodeBlunder/Ai-phishGaurdBeta.git
+list
+firebase
+firebse
+clear
+deactivate
+rm -rf venv
+nix-shell -p python311 python311Packages.pip python311Packages.virtualenv
+
+python3.11 --version
+
+rm -rf venv
+
+python -c "import numpy, pandas, sklearn; print('All libraries installed successfully')"
+
+python -c "import numpy, pandas, sklearn; print('OK')"
+
+pip install numpy pandas scikit-learn
+
+source venv/bin/activate.fish
+
+source venv/bin/activate
+
+python3 -m venv venv
+
+jupyter-notebook
+jupyter notebook
+cd Pandas-SHIT/
+cd Desktop
+open Desktop/Pandas-SHIT/
+open Desktop/Pandas-Demo/
+mkdir Pandas-SHIT
+bash
+source venv/bin/activate
+python3 -m venv venv
+echo $0
+python -m venv venv
+flutter run
+flutter pub get
+flutter create .
+cd hearable_glytch_full
+nix-shell -p unzip --run "unzip hearable_glytch_full.zip"
+
+hearable_glytch_full.zip
+
+flutter devices
+
+flutter doctor --android-licenses
+
+flutter doctor
+flutter docter
+sudo nixos-rebuild switch
+sudo sed -i '/# redis.servers."".enable = true;/a\    \n    # MongoDB service\n    mongodb = {\n      enable = true;\n      bind_ip = "127.0.0.1";  # Listen on localhost only for security\n    };' /etc/nixos/configuration.nix
+sudo cp /etc/nixos/configuration.nix /etc/nixos/configuration.nix.backup
+cat /etc/nixos/configuration.nix
+install mongo db
+cat /etc/os-release
+npm
+xit
+jenkins
+ps -al
+ps 0al
+bash zombie.sh
+nano zombie.sh
+cat zombie.sh
+touch zombie.sh
+ifconfig/renew
+ifconfig
+ipconfig
+ifonfig
+htop
+ps -af
+ps
+OPENROUTER_API_KEY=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 node server/index.js
+node server/index.js
+npm install express cors body-parser openai
+npm install openai
+sudo reboot now
+sudo reboot
+npm start
+npm help
+npm dev
+next start
+git clone https://github.com/CodeBlunder/ai-attendance-bunk-predictor.git
+man --help
+man -a
+man
+ps -a
+top
+docker ps
+docker logs
+docker build -t rg .
+docker build -t rg
+docker pull --help
+docker pull
+git branch -D ra
+git branch -d ra
+git -d ra
+git ra
+git master
+git master ]
+clera
+git exit
+git
+git reset --hard
+git help
+git reset
+git switch master
+git merge master
+git commit -m "new changes made"
+git switch ra
+git swith ra
+git merge ra
+git checkout master
+git commit -m "conflict is solved"
+git branhc
+git init .
+git commit -m "changes made in old file"
+git checkout ra
+git commit -m "new updates are done in old file"
+git staus
+git stattus
+git branch -m pra ra
+git branch pra
+git config --list
+git reset --soft HEAD
+git commit -m "updated old file"
+git log
+b1 git init
+/nix/store/aypa8p5fyd9ays71dlka9qhagssapmr5-python3-3.13.4-env/bin/python3.13 /home/cyberphynix/b1/new.py
+docker --version
+doker --version
+cealr
+run
+rustc --help
+rust
+rocket
+cargo run
+cargo urn
+./RUST-SHIT
+cd target/release
+cargo build --release
+cd target/debug
+cd .
+pwd
+cd target/debug/
+cargo build
+rm -r target
+./target/debug/RUST-SHIT
+cd target
+cargo init
+cd RUST-SHIT
+mkdir RUST-SHIT
+cd Documents
+clar
+rmdir Newshit
+rmkdir Newshit
+cargo init --lib
+cd Newshit
+mkdir Newshit
+cd NewShit
+cd
+cargo
+rustc new.rs
+rustc run
+'/home/cyberphynix/Documents/Newshit/new.rs'
+'/home/cyberphynix/Downloads/EVS/new.rs'
+rustc
+run rustc
+cargo install rustlings --version 6.4.0
+cargo install rustlings
+cargo --version
+rustlings --version
+rustc --version
+environment.systemPackages = with pkgs; [
+rustc
+cargo
+rustlings
+];
+debug
+new chat please
+NR@#xin2k25
+nix search nixpkgs --extra-experimental-features nix-command --extra-experimental-features flakes cisco
+nix search nixpkgs cisco packet tracer
+claer
+git commit -m "added readme file"
+git add readme.md
+git commit -m "added second line"
+git add o.txt
+git remote
+git remove
+git remote add origin https://github.com/CodeBlunder/git-learnin-.git
+git branch -m main
+git commit -m "add file one"
+touch o.txt
+cd two
+git reflog
+git log--oneline
+git rebase master
+git commit -m "i have fixed everyting"
+git checkout yellowmode
+git checkout yellomode
+git commit -m "fix for yellow"
+git add fixes.txt
+git commit -m "add yellow mode"
+git add yell.txt
+git switch -c yellowmode
+git  checkout orange
+git rebase main
+orange
+git merge orange
+git merge pinkmode
+git merge bug-hunter
+git commit -m "orange mode on"
+git add or.txt
+git checkout orange
+git branch orange
+git branch pinkmode
+git checkout pinkmode
+cd logs
+git commit -m "pink mode fix"
+git commit -m "start pink mode"
+git add pink.txt
+git commit -m
+git switch -c pinkmode
+git switch pinkmode
+cd one
+git tag
+git tag shit
+git stash list
+git stash
+git checkout bug-hunter
+git diff --staged
+git diff -staged
+git diff
+git add file.txt
+touch fixes.txt
+cd practice
+cd documents
+cd pratice
+CLEAR
+git branch -m bug-fix bug-hunter
+git commit -m "conflict resolve"
+git merge bug-fix
+git commit -m "2026 added"
+git commit -m "add 2026"
+git checkout bug-fix
+git commit -m "manually merge with bug-fix"
+git merge --abort
+git commit -m "header year"
+git commit -m "2026 note added"
+git --help
+git conflict
+git switch bug-fix
+git checkout dark-mode
+git commit -m "another fix"
+git branch -c dark-mode
+git checkout orange-mode
+git switch -c dark-mode
+git stasu
+git commit -m "add fix file"
+git add bug-fix
+git branch bug-fix
+nixos-rebuild dry-build --show-trace
+warp-cli
+update warp
+clear the conversatio
+git update-ref HEAD $commit
+set commit $(echo "Initial Commit" | git commit-tree $tree)
+commit=$(echo "Initial Commit" | git commit-tree $tree)
+set tree $(git write-tree)
+tree=$(git write-tree)
+$sha1
+set sha1 $(git hash-object -w demo.txt)
+sha1=$(git hash-object -w demo.txt)
+touch demo.txt
+git ls-tree 99f555c534e1a5c59d976ab02bb7586f63316980
+git ls tree 99f555c534e1a5c59d976ab02bb7586f63316980
+git show -s --pretty=raw 8bddd69
+git commit -m "add gitignore file"
+git add .gitignore
+ls -la
+ok
+ps -eo pid,user,comm,args | grep -E "(warp|terminal|gnome-terminal|konsole|xterm)"
+loginctl list-sessions
+wmctrl -l 2>/dev/null || echo "wmctrl not available"
+ps -eo pid,user,comm,args | grep cyberphynix | grep -v -E "(\[|systemd|dbus|pipewire|gsd-|.gnome|localsearch)" | head -15
+ps -eo pid,user,comm | grep cyberphynix | wc -l
+ps -eo pid,user,comm,args | grep -E "(firefox|chrome|chromium|code|gedit|libreoffice|writer|calc|thunderbird|vlc|gimp|inkscape|blender)" | head -10
+ps -eo pid,ppid,user,comm,args --sort=-%cpu | head -20
+pgrep -f "firefox|chrome|code|gedit|libreoffice" || echo "No common applications found"
+ps -ef | grep -E "(firefox|chrome|code|gedit|libreoffice|writer|calc)" | grep -v grep
+ps aux | grep -E "(firefox|chrome|code|gedit|libreoffice|writer|calc)" | grep -v grep
+systemd-inhibit --list
+sudo shutdown -h now
+git commit -m "added content in the second file"
+git add file2.txt
+git statsu
+git commit -m "first commit"
+git add file.txt file2.txt
+git inti
+cd .git/
+git config --global user.name "CodeBlunder"
+git config --global user.email "vvce23cse0131@vvce.ac.in"
+git --version
+tracepath google.com
+tracert
+tracepath 118.151.209.5
+ping 118.151.209.5
+nslookup www.google.com
+ping
+tracepath www.geeksforgeeks.org
+tracepath https:www.geeksforgeeks.org
+tracepath https://www.geeksforgeeks.org/
+tracepath www.google.com
+tracepath
+traceroute
+rm new.txt
+open new.txt
+echo "hi" new.txt
+rm new.txtg
+touch new.txt
+touch new.txtg
+cd Music/
+nix search nixpkgs packet-tracer --extra-experimental-features nix-command --extra-experimental-features flakes
+nix-env -qaP | grep -i packet
+nix search nixpkgs packet-tracer
+sudo nix-collect-garbage -d
+sudo nano /etc/nixos/configuration.nix
+ls -la /etc/nixos/
+which openvpn
+obsidian --version
+which obsidian
+NIXPKGS_ALLOW_UNFREE=1 nix profile install nixpkgs#obsidian --extra-experimental-features nix-command --extra-experimental-features flakes --impure
+nix profile install nixpkgs#obsidian --extra-experimental-features nix-command --extra-experimental-features flakes
+nix-channel --list
+nix-env -iA nixpkgs.obsidian
+nix search nixpkgs obsidian --extra-experimental-features nix-command --extra-experimental-features flakes
+nix search nixpkgs obsidian
+rm /tmp/nixos-config-with-burn-my-windows.nix
+grep -n "burn-my-windows" /etc/nixos/configuration.nix
+sudo cp /tmp/nixos-config-with-burn-my-windows.nix /etc/nixos/configuration.nix
+ls -la ~/.config/warp-terminal
+git config --list --global 2>/dev/null || echo "No global git config found"
+find ~/.config/fish -type f
+ls -la ~/.ssh ~/.gitconfig ~/.vimrc ~/.bashrc ~/.profile 2>/dev/null | head -10
+ls -la ~/.config
+find ~/.config -name "*.conf" -o -name "config*" -o -name "*.fish" | head -20
+ls -la /home/cyberphynix | grep "^\."
+ollama
+sudo
+sudo nixos-rebuild dry-build
+sudo cp rahulconf.nix /etc/nixos/configuration.nix
+cd Downloads/

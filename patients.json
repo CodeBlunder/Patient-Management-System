@@ -1,0 +1,12 @@
+{
+    "P002": {
+        "name": "Jane",
+        "city": "kerela",
+        "age": 21,
+        "gender": "Female",
+        "height": 1.64,
+        "weight": 61.0,
+        "bmi": 22.68,
+        "verdict": "Normal"
+    }
+}
